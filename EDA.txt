@@ -1,0 +1,595 @@
+STRATEGI INVESTIGASI PEMBELAAN HUKUM
+Perkara Elya Dwi Admoko – Dugaan Pengelolaan Keuangan PD BPR Artha Praja Kota Blitar Tahun 2018–2019
+Setelah saya membaca dan menghubungkan dokumen yang Anda unggah, yaitu:
+1. Berita Acara Pemeriksaan Tersangka Elya Dwi Admoko (101 halaman).
+2. Berita Acara Pemeriksaan Saksi (682 halaman), termasuk pemeriksaan Evi Sulistia Watiningsih dan saksi-saksi lainnya.
+3. Berita Acara Pemeriksaan Ahli (242 halaman), termasuk keterangan tim auditor Inspektorat Kota Blitar.
+Saya akan mengambil posisi sebagai kuasa hukum yang melakukan defence investigation atau investigasi pembelaan.
+
+Artinya, saya tidak akan sekadar mencari kelemahan dakwaan atau menyusun argumentasi bahwa klien tidak bersalah. Saya akan membangun kembali peristiwa secara independen, menguji setiap mata rantai pembuktian, mencari fakta yang memberatkan maupun meringankan, dan memastikan apakah benar terdapat hubungan antara tindakan individual Elya dengan kerugian yang dituduhkan.
+
+Ada satu prinsip yang akan saya pegang:
+
+Saya tidak akan memulai investigasi dengan pertanyaan bagaimana membuktikan Elya tidak bersalah. Saya akan memulainya dengan pertanyaan: apa sebenarnya yang terjadi, siapa yang melakukan apa, siapa yang mengetahui apa, siapa yang menikmati hasilnya, dan apa bukti yang menghubungkan masing-masing orang dengan peristiwa tersebut?
+
+Ini penting karena dari BAP yang saya baca, terdapat beberapa persoalan yang menurut saya sangat layak menjadi pusat investigasi pembelaan.
+
+I. TEMUAN AWAL: ADA TIGA PERISTIWA YANG TIDAK BOLEH DICAMPURADUKKAN
+Saya melihat konstruksi perkara ini harus dipisahkan menjadi tiga kelompok peristiwa.
+PERISTIWA 1 — Fraud transaksi nasabah
+Rp757.127.813,55
+Penarikan tabungan 14 nasabah dengan slip yang diduga palsu.
+
+Pelaku yang disebut dalam sejumlah keterangan adalah Evi Sulistia Watiningsih sebagai teller.
+
+PERISTIWA 2 — Ketekoran kas
+Rp245.001.333
+Selisih antara saldo kas dalam sistem dan uang fisik.
+
+Perlu ditelusuri siapa yang menguasai kas, siapa yang melakukan opname, siapa yang mengawasi, serta bagaimana selisih itu terbentuk.
+
+PERISTIWA 3 — Penggunaan uang setoran dan gaji
+Rp30.945.000
+Setoran nasabah Rusmiatun Rp30 juta dan gaji petugas kebersihan Rp945 ribu.
+
+Perlu diuji siapa penerima manfaat, bagaimana pencatatan dan pertanggungjawabannya, serta siapa yang mengetahui.
+
+Total empat komponen tersebut menurut laporan audit adalah Rp1.033.074.146,55.
+
+Tetapi ada hal yang harus kita perhatikan: angka-angka tersebut merupakan komponen yang diklaim sebagai kerugian dalam hasil audit. Belum boleh diasumsikan bahwa seluruhnya merupakan kerugian yang secara hukum dapat dibebankan kepada Elya.
+
+Kita harus menguji masing-masing peristiwa secara terpisah, termasuk kemungkinan tumpang tindih pencatatan dan pemulihan dana.
+
+Jangan sampai perbuatan yang diduga dilakukan Evi otomatis dikonstruksikan sebagai perbuatan Elya hanya karena Elya merupakan Direktur Utama.
+
+II. TITIK PALING PENTING: MEMISAHKAN PELAKU FRAUD DENGAN PERTANGGUNGJAWABAN DIREKSI
+Ini akan menjadi fokus investigasi pertama saya.
+
+Dalam BAP Evi, halaman 2–4, terdapat keterangan bahwa Evi:
+- Bekerja di PD BPR Artha Praja sejak 2015.
+- Menjadi teller sejak Januari 2017.
+- Bertugas menerima setoran dan melayani penarikan nasabah.
+- Bertanggung jawab atas kesesuaian uang fisik dengan catatan sistem dan laporan kas.
+Pada BAP saksi, halaman 67–68, diterangkan pula bahwa Evi mempunyai akses langsung terhadap transaksi teller.
+
+Dengan demikian, kita memiliki fakta awal bahwa Evi bukan orang luar yang sekadar berhubungan dengan transaksi. Ia adalah petugas yang secara fungsional menjalankan transaksi kas.
+
+Tetapi investigasi tidak boleh berhenti di sana.
+
+Pertanyaan selanjutnya adalah: apakah Elya mengetahui, memerintahkan, menyetujui, membantu, atau memperoleh manfaat dari perbuatan tersebut?
+
+Itulah yang harus dibuktikan secara individual.
+
+Saya akan membangun empat hipotesis:
+Hipotesis	Hal yang harus dibuktikan
+H1	Evi melakukan fraud secara individual dengan memanfaatkan akses teller.
+H2	Terdapat kelemahan pengawasan operasional yang memungkinkan fraud.
+H3	Ada pihak lain yang mengubah atau menyalahgunakan otorisasi sistem.
+H4	Elya secara sadar terlibat dalam perbuatan atau mempunyai kontribusi pidana yang dapat dibuktikan.
+
+H4 tidak boleh disimpulkan hanya dari jabatan, hubungan atasan-bawahan, atau adanya kelemahan pengendalian internal.
+
+Sebaliknya, H1 juga tidak boleh dijadikan alasan otomatis untuk membebaskan seluruh tanggung jawab Elya. Harus diuji apa yang sesungguhnya dilakukan Elya dalam setiap transaksi dan dalam pengelolaan kas.
+
+III. INVESTIGASI TERHADAP EVI: SAKSI KUNCI ATAU SUMBER UTAMA KONSTRUKSI PERKARA?
+Menurut saya, Evi adalah salah satu titik paling strategis dalam perkara ini.
+
+Bukan karena kita harus menyerang pribadinya, melainkan karena keterangan Evi menjadi salah satu dasar untuk menghubungkan dugaan fraud transaksi dengan tanggung jawab Direksi.
+
+Saya menemukan sejumlah hal yang harus kita uji.
+1. Status Evi sebagai terpidana dalam perkara yang berkaitan
+Dalam BAP saksi tanggal 22 Mei 2026, halaman 2, Evi menerangkan sedang menjalani pidana penjara 2 tahun 8 bulan dan denda Rp100 juta dalam perkara korupsi.
+
+Hal ini penting, tetapi harus ditempatkan secara proporsional.
+
+Status terpidana tidak otomatis menjadikan seluruh keterangannya tidak benar. Namun, kita wajib mengetahui:
+- Apa persisnya tindak pidana yang telah diputus?
+- Siapa saja pihak yang menjadi terdakwa dalam perkara sebelumnya?
+- Apakah fakta mengenai keterlibatan Elya sudah diperiksa dalam perkara tersebut?
+- Apakah putusan sebelumnya telah menyatakan adanya keterlibatan Elya?
+- Apakah terdapat fakta yang tidak pernah diperiksa oleh hakim sebelumnya?
+- Apakah keterangan Evi dalam BAP sekarang konsisten dengan keterangannya dalam perkara terdahulu?
+Saya akan meminta salinan lengkap putusan perkara Evi, surat dakwaan, tuntutan, nota pembelaan, dan berita acara persidangan yang relevan.
+
+Tujuannya bukan mendiskreditkan Evi, melainkan menguji konsistensi, sumber pengetahuan, dan batas kebenaran keterangannya.
+2. Pisahkan keterangan langsung dengan keterangan yang diperoleh dari orang lain
+Ini sangat penting.
+
+Dalam BAP para nasabah, beberapa orang menerangkan bahwa awalnya mereka tidak mengetahui siapa yang melakukan penarikan. Mereka baru mengetahui bahwa pelakunya Evi setelah diberitahu manajemen BPR.
+
+Sebagai contoh, dalam BAP saksi nasabah, ditemukan keterangan mengenai penarikan rekening Tashudi tanggal 26 November 2018 sebesar Rp2 juta dan 14 Januari 2019 sebesar Rp2,2 juta.
+
+Nasabah menyatakan tidak pernah memberikan izin dan kemudian memperoleh pengembalian saldo.
+
+Fakta ini dapat mendukung adanya transaksi yang tidak sah. Tetapi keterangan nasabah tersebut tidak otomatis membuktikan siapa yang memerintahkan, mengetahui, atau menerima hasil transaksi.
+
+Saya akan membuat klasifikasi:
+Sumber keterangan	Nilai yang harus diuji
+Nasabah	Apakah benar tidak melakukan transaksi dan tidak memberi kuasa?
+Evi	Apakah melakukan transaksi, membuat slip, dan menerima uang?
+Rubingatin	Apakah mengetahui, mengotorisasi, atau menyerahkan uang?
+Bagian akuntansi	Apakah mengetahui perubahan pencatatan dan penghapusan transaksi?
+Bagian IT	Siapa yang mengubah limit dan atas perintah siapa?
+Direksi	Apa yang diketahui, disetujui, dan dilakukan Elya?
+
+Jangan sampai keterangan saksi yang hanya mengetahui dari cerita manajemen diperlakukan seolah-olah ia menyaksikan sendiri perbuatan tersebut.
+3. Uji hubungan Evi dengan Elya melalui transaksi konkret
+Saya tidak akan mengajukan pertanyaan abstrak seperti:
+
+"Apakah Elya terlibat?"
+
+Pertanyaan itu terlalu mudah dijawab dengan pendapat atau asumsi.
+
+Saya akan mengambil setiap transaksi yang dipersoalkan dan mengujinya secara individual.
+
+Contohnya:
+- Siapa yang membuat slip?
+- Siapa yang menandatangani?
+- Siapa yang menginput transaksi?
+- Siapa yang melakukan otorisasi di sistem?
+- Apakah nasabah hadir?
+- Apakah uang benar-benar diserahkan?
+- Siapa yang menerima uang secara fisik?
+- Apakah ada bukti transfer atau aliran dana kepada Elya?
+Jika tidak ada bukti yang menghubungkan Elya dengan penerimaan uang atau kesengajaan membantu perbuatan Evi, hal tersebut harus menjadi bagian dari analisis pertanggungjawaban pidana.
+
+Namun, apabila terdapat bukti fiat atau persetujuan Elya, kita juga wajib mengujinya. Apakah fiat itu diberikan atas transaksi yang tampak normal, atau Elya mengetahui bahwa transaksi tersebut fiktif?
+
+Itulah perbedaan antara persetujuan administratif dan kesengajaan dalam tindak pidana.
+
+IV. TEMUAN KRITIS: SISTEM OTORISASI DAN PERUBAHAN LIMIT
+Ini salah satu bagian yang menurut saya paling penting untuk dibongkar.
+
+Dalam Surat Edaran Direksi Nomor 580/006.VI.2.a.3.BPR.III/410.400.2/2017 tanggal 31 Maret 2017, pembagian otorisasi transaksi tunai adalah:
+Pejabat	Batas kewenangan
+Teller	Sampai dengan Rp5 juta
+Kepala Bagian Operasional	Rp5 juta–Rp25 juta
+Direksi	Di atas Rp25 juta
+
+Akan tetapi, BAP ahli dan keterangan lainnya menyebutkan adanya perubahan limit sistem:
+Perubahan limit yang dipersoalkan
+Limit teller semula
+Rp5 juta
+
+Limit teller setelah perubahan
+Rp500 juta
+
+Limit Kabag Ops semula
+Rp25 juta
+
+Limit Kabag Ops setelah perubahan
+Unlimited
+
+
+Angka perubahan sebagaimana diterangkan dalam dokumen pemeriksaan.
+Di sini ada tiga orang yang harus diperiksa secara mendalam:
+1. Elya Dwi Admoko selaku Direksi.
+2. Rubingatin selaku Kepala Bagian Operasional.
+3. Hendy Purnomo selaku petugas yang melakukan perubahan setting sistem.
+Dalam keterangan yang termuat pada BAP ahli dan BAP terkait, Hendy disebut mengubah limit berdasarkan perintah Rubingatin. Rubingatin membantah pernah memerintahkan perubahan tersebut.
+
+Sementara itu, terdapat keterangan Elya bahwa ia tidak mengetahui perubahan limit karena hal tersebut merupakan ranah bagian IT dan vendor.
+
+Ini belum menyelesaikan persoalan. Justru membuka pertanyaan baru.
+
+Siapa yang benar-benar memerintahkan perubahan, siapa yang memiliki kewenangan, siapa yang menyetujui, dan siapa yang mengetahui bahwa perubahan itu menyimpang dari Surat Edaran Direksi?
+
+Saya akan menguji:
+- Log aktivitas administrator CBS.
+- User ID yang melakukan perubahan.
+- Tanggal dan waktu perubahan.
+- IP address dan perangkat yang digunakan.
+- Tiket pekerjaan kepada vendor.
+- Surat perintah atau permintaan perubahan.
+- Percakapan antara Hendy, Rubingatin, dan Direksi.
+- Riwayat perubahan konfigurasi sistem.
+- Apakah perubahan limit tersebut masih berlaku setelah transaksi yang dipersoalkan selesai.
+Poin yang sangat penting: apabila perubahan dilakukan tanpa persetujuan Elya, apakah dapat dibuktikan bahwa Elya mengetahui perubahan tersebut dan secara sadar membiarkannya?
+
+Sebaliknya, jika terdapat bukti bahwa Elya mengetahui dan menyetujui perubahan, kita harus menilai konteks, alasan, waktu, serta hubungannya dengan transaksi fraud.
+
+Saya tidak akan menutup mata terhadap fakta yang memberatkan klien. Saya justru akan mengujinya lebih dahulu agar strategi pembelaan tidak rapuh di persidangan.
+
+V. TEMUAN YANG SANGAT PENTING: PENDAPAT AHLI INSPEKTORAT BELUM SEPENUHNYA MENJAWAB PERTANGGUNGJAWABAN INDIVIDUAL ELYA
+Saya menemukan beberapa keterangan penting dari BAP ahli Dian YudistiAntono.
+
+Ini bukan berarti laporan audit otomatis tidak sah. Namun, metodologi dan cakupan pemeriksaannya harus diuji.
+
+Pertama: pemeriksaan brankas tidak dilakukan secara mendalam.
+
+Dalam BAP ahli, halaman 7, pertanyaan 14, ahli menyatakan bahwa tim tidak terlalu detail memeriksa pengelolaan brankas karena lebih berfokus pada data sistem dan nasabah yang terkait dengan fraud Evi.
+
+Padahal, pengelolaan kas merupakan bagian penting untuk mengetahui:
+- Siapa yang mempunyai akses fisik terhadap uang.
+- Siapa pemegang kunci brankas.
+- Bagaimana mekanisme pengamanan.
+- Siapa yang melakukan opname kas.
+- Apakah terdapat dual custody.
+- Bagaimana pertanggungjawaban saldo akhir harian.
+Kedua: ahli mengakui adanya keterbatasan waktu investigasi.
+
+Masih dalam BAP tersebut, ahli menerangkan bahwa tim mengalami keterlambatan akses pemeriksaan ke BPR dan harus berkoordinasi dengan OJK Kediri.
+
+Hal ini harus diuji untuk mengetahui apakah terdapat dokumen atau fakta yang belum diperiksa.
+
+Ketiga: ada dokumen SPI yang tidak diperoleh saat investigasi.
+
+Dalam BAP ahli, halaman 13–15, terdapat keterangan bahwa sejumlah dokumen SPI tahun 2016, 2017, dan kertas kerja pemeriksaan TI tahun 2018 tidak diberikan kepada tim saat investigasi.
+
+Bahkan ahli menyatakan tidak dapat melakukan konfirmasi atas temuan-temuan tertentu karena dokumen tersebut tidak diterima.
+
+Dokumen ini justru sangat penting karena menyangkut apakah kelemahan pengendalian internal sudah diketahui, siapa yang mengetahui, dan tindakan apa yang telah dilakukan.
+
+Keempat: ahli menggunakan asumsi dalam beberapa kesimpulannya.
+
+Saya mencatat beberapa ungkapan dalam BAP ahli:
+- "Dapat diasumsikan."
+- "Menurut asumsi kami."
+- "Berarti tidak ada effort/upaya atau sudah ditindaklanjuti namun berjalan belum maksimal."
+Pernyataan tersebut harus dipisahkan dari fakta yang benar-benar diperiksa dan diverifikasi.
+
+Ahli boleh menyampaikan pendapat profesional, tetapi pendapat mengenai kesalahan pidana dan pertanggungjawaban terdakwa tetap harus diuji berdasarkan fakta serta kewenangan pengadilan.
+
+Kelima: terdapat keterangan ahli yang membedakan penguasaan dan pengawasan kas.
+
+Pada BAP ahli, halaman 6–7, ahli menerangkan:
+- Penguasaan kas berada pada teller.
+- Pengawasan berjenjang berada pada Kepala Bagian Operasional, Rubingatin.
+- Penguasaan kas harian secara langsung merupakan tanggung jawab teller.
+- Rubingatin memiliki fungsi pengawasan terhadap kegiatan operasional dan teller.
+Ini merupakan fakta penting yang harus dipertemukan dengan dokumen uraian jabatan, SOP, bukti pengawasan, dan praktik operasional yang sebenarnya.
+
+Namun, jangan langsung menyimpulkan bahwa Direksi bebas tanggung jawab. Kita harus membuktikan ruang lingkup kewajiban Elya dan tindakan konkret yang dilakukan atau tidak dilakukannya.
+
+VI. FAKTA YANG JUSTRU MEMBERATKAN ELYA: HARUS DIHADAPI, BUKAN DIHINDARI
+Sebagai kuasa hukum, saya harus jujur menyampaikan bahwa ada beberapa keterangan yang tidak boleh kita abaikan.
+
+Terutama keterangan Evi dalam BAP halaman 8–11.
+
+Evi menerangkan bahwa:
+1. Elya tidak melakukan penghitungan uang fisik pada awal maupun akhir hari.
+2. Fiat pada slip transaksi kadang dilakukan setelah laporan harian selesai, bahkan disebut menumpuk beberapa hari.
+3. Elya mengetahui perubahan limit otorisasi CBS.
+4. Elya tidak menjalankan otorisasi sistem sebagaimana kewenangan Direksi.
+5. Elya tidak melakukan pengecekan kebenaran transaksi langsung dengan nasabah.
+6. Elya tidak memegang sendiri akun super user yang seharusnya menjadi kewenangan Direksi.
+Bahkan Evi menyatakan bahwa kelemahan tersebut memberinya kesempatan melakukan fraud selama September 2018 sampai April 2019.
+
+Ini adalah keterangan yang berbahaya bagi pembelaan apabila dibiarkan tanpa pengujian.
+
+Namun, kita harus membedakan tiga hal:
+- Apakah Elya memang tidak menjalankan seluruh prosedur pengawasan?
+- Apakah kegagalan prosedur tersebut merupakan kelalaian administratif atau pelanggaran tata kelola?
+- Apakah terdapat bukti bahwa Elya dengan sengaja melakukan atau turut serta dalam tindak pidana yang didakwakan?
+Ketiganya tidak boleh dicampuradukkan.
+A. Konfrontasi keterangan Evi dengan keterangan Elya
+Dalam BAP tersangka Elya, pertanyaan 150–153, terdapat jawaban yang sangat penting.
+
+Elya menerangkan bahwa terdapat enam transaksi yang menurut nominalnya masuk dalam kewenangan Direksi. Ia menyatakan telah melakukan validasi secara berjenjang, yaitu teller melaporkan kepada Kabag Ops, kemudian Kabag Ops melaporkan kepada dirinya. Setelah validasi, uang dapat dikeluarkan oleh teller dan paraf dilakukan pada akhir hari.
+
+Pada pertanyaan 151, Elya menyatakan tidak mengetahui siapa yang menggunakan uang hasil transaksi fiktif tersebut.
+
+Pada pertanyaan 152–153, ia juga membedakan kewenangannya dari tanggung jawab teller dalam penerimaan setoran dan pengeluaran uang.
+
+Ini harus kita konfrontasikan dengan keterangan Evi.
+Pokok masalah	Keterangan Evi	Keterangan Elya
+Fiat transaksi	Disebut dilakukan setelah transaksi dan laporan harian	Menyatakan melakukan validasi berjenjang dan paraf akhir hari
+Pengawasan kas	Direksi tidak menghitung uang fisik	Penghitungan kas dilakukan teller bersama Kabag Ops
+Perubahan limit	Evi menyatakan Direksi mengetahui	Elya menyatakan tidak mengetahui perubahan setting secara teknis
+Otorisasi CBS	Direksi disebut tidak menjalankan otorisasi	Elya menerangkan validasi dilakukan secara berjenjang
+Penggunaan uang hasil fraud	Evi menyebut fraud dilakukan oleh dirinya	Elya menyatakan tidak mengetahui pengguna uang hasil transaksi fiktif
+
+Sumber: BAP Evi halaman 8–11 dan BAP tersangka Elya halaman 7–9. Berita Acara Pemeriksaan Saksi(1).pdf
+ Berita Acara Pemeriksaan Tersangka(1).pdf
+
+
+Di sinilah investigasi harus bekerja.
+
+Jangan hanya menanyakan siapa yang benar. Cari bukti objektif untuk menentukan siapa yang benar.
+
+Contohnya, ambil enam transaksi yang disebut Elya. Periksa waktu transaksi, waktu validasi, waktu paraf, identitas pengguna CBS, waktu pencairan, dan siapa yang secara fisik menyerahkan uang.
+
+Apabila waktu paraf ternyata setelah transaksi selesai, apakah itu merupakan kebiasaan administrasi yang berlaku saat itu? Apakah praktik tersebut diketahui oleh seluruh pejabat? Apakah Elya mengetahui bahwa slip yang diajukan mengandung transaksi fiktif?
+
+Pertanyaan-pertanyaan tersebut jauh lebih menentukan daripada sekadar perdebatan mengenai siapa yang paling bertanggung jawab secara struktural.
+B. Jangan lupakan fakta mengenai brankas
+Ada hal lain yang menarik.
+
+Dalam BAP Evi halaman 10–11, ia menerangkan bahwa:
+- Kunci brankas yang seharusnya berada pada Direksi dalam praktiknya diserahkan kepada Rubingatin.
+- Evi dan Rubingatin sering membuka ruang khasanah tanpa kehadiran Elya.
+- Kode kombinasi diketahui Rubingatin.
+- Kunci brankas baru diserahkan kepada Elya ketika ada pemeriksaan OJK.
+Sementara dalam BAP tersangka Elya, pertanyaan 156, Elya menjelaskan mekanisme penghitungan kas awal dan akhir hari yang melibatkan teller bersama Kabag Ops.
+
+Fakta ini harus diperiksa melalui dokumen pengamanan dana perusahaan, buku serah terima kunci, berita acara pembukaan brankas, serta keterangan petugas kebersihan.
+
+Jangan sampai kita membuat kesimpulan bahwa Elya tidak menguasai uang hanya berdasarkan keterangan Evi. Namun, jangan pula mengabaikan kemungkinan bahwa Elya memang menyerahkan penguasaan fisik kepada bawahannya.
+
+Penguasaan jabatan, penguasaan administratif, dan penguasaan fisik atas uang merupakan tiga hal yang harus dibedakan.
+
+VII. INVESTIGASI KHUSUS TERHADAP PENGGUNAAN UANG KAS OLEH ELYA
+Ini bagian yang menurut saya harus ditangani dengan sangat hati-hati.
+
+Dalam BAP tersangka halaman 6–7, pertanyaan 145–149, Elya menerangkan bahwa ia:
+- Memiliki hak tunjangan transport.
+- Mengambil uang dari kas BPR ketika ada kepentingan dinas.
+- Terkadang meminta uang terlebih dahulu kepada Rubingatin.
+- Menyerahkan bukti penggunaan kepada Rubingatin pada hari yang sama atau hari berikutnya.
+- Terkadang menggunakan uang pribadi terlebih dahulu untuk kepentingan dinas, kemudian menyerahkan bukti penggunaannya agar dibuatkan pertanggungjawaban.
+- Menyatakan tidak menggunakan pos dana operasional selama menjabat.
+Ini adalah bagian yang harus saya investigasi secara independen.
+
+Saya tidak akan langsung menyatakan penggunaan uang kas tersebut sebagai tindakan yang sah. Saya juga tidak akan menerima begitu saja framing pemeriksa yang menyebutnya sebagai penggunaan untuk kepentingan pribadi.
+
+Kita harus menemukan bukti transaksi.
+
+Dokumen yang wajib saya minta:
+Dokumen	Tujuan investigasi
+Buku kas harian 2018–2019	Melacak setiap pengeluaran
+Bukti BBM dan transportasi	Memastikan tujuan pengeluaran
+Nota makan dan konsumsi tamu	Memeriksa penerima manfaat
+Bukti pengeluaran rumah dinas	Memisahkan biaya dinas dan pribadi
+Voucher kas keluar	Mengetahui dasar pencairan
+SPJ dan laporan pertanggungjawaban	Memastikan pertanggungjawaban
+Buku pembantu dan jurnal umum	Memeriksa pencatatan akuntansi
+Rekening koran	Melacak aliran dana
+Bukti tunjangan Direksi	Memeriksa apakah ada hak yang belum dibayarkan
+
+Saya akan membuat rekonsiliasi per transaksi:
+\[
+\text{Kas Keluar} - \text{Bukti Penggunaan}
+= \text{Selisih yang Harus Dijelaskan}
+\]
+
+Jika terdapat selisih, kita harus mengidentifikasi apakah selisih itu merupakan:
+- Uang muka yang belum dipertanggungjawabkan.
+- Biaya operasional yang belum dibukukan.
+- Pengeluaran pribadi.
+- Pengeluaran dinas yang sah.
+- Atau penggunaan uang yang tidak dapat dipertanggungjawabkan.
+Jangan sampai pembelaan kita justru runtuh karena ada pengakuan penggunaan uang kas yang tidak pernah kita rekonsiliasi.
+
+Dan jangan pula seluruh pengeluaran operasional Direksi dianggap sebagai keuntungan pribadi tanpa memeriksa bukti penggunaan serta dasar pengeluarannya.
+Berita Acara Pemeriksaan Tersangka(1).pdf
+
+VIII. MEMBONGKAR KUALITAS PENGHITUNGAN KERUGIAN KEUANGAN
+Saya menemukan setidaknya tiga persoalan yang harus diteliti lebih lanjut.
+1. Ketidakkonsistenan nominal ketekoran kas
+Dalam BAP ahli, pertanyaan 5–7, terdapat penyebutan ketekoran kas Rp245.002.333 pada bagian pertanyaan, sedangkan jawaban dan tabel perhitungan menyebut Rp245.001.333.
+
+Perbedaannya Rp1.000.
+
+Ini tidak otomatis membatalkan audit. Tetapi menunjukkan perlunya pemeriksaan terhadap angka sumber, dokumen rekonsiliasi, dan konsistensi laporan.
+
+Kita harus memperoleh dokumen asli, bukan hanya mengandalkan angka yang disalin ke BAP.
+2. Dana nasabah telah dipulihkan
+Dalam uraian hasil pemeriksaan Inspektorat yang dikutip dalam BAP ahli, disebutkan:
+- Nilai temuan terhadap 15 nasabah: Rp1.033.074.146,55.
+- Dana nasabah yang telah dipulihkan sampai tanggal pemeriksaan: Rp937.635.195,78.
+Artinya, terdapat pemulihan yang perlu ditelusuri secara rinci.
+
+Selisih matematis kedua angka tersebut adalah:
+Rp95.438.950,77
+Selisih setelah dikurangi nilai pemulihan yang disebutkan dalam keterangan audit.
+
+Tetapi saya tidak akan langsung menyatakan angka tersebut sebagai kerugian akhir. Kita perlu mengetahui siapa yang membayar pemulihan, kapan dibayarkan, dari pos mana, apakah ada pengembalian dari pelaku, dan apakah penghitungan auditor sudah memperhitungkan pemulihan tersebut.
+
+Penggantian saldo nasabah oleh BPR tidak otomatis membuktikan bahwa Elya secara pribadi mengembalikan uang atau memperoleh keuntungan.
+3. Dasar audit harus diuji, bukan hanya hasil akhirnya
+BAP ahli menerangkan bahwa pemeriksaan awal menggunakan sampel 32 nasabah dan ditemukan 15 nasabah terdampak.
+
+Kita harus meminta:
+- Daftar lengkap 32 nasabah yang disampling.
+- Dasar pemilihan sampel.
+- Daftar seluruh transaksi yang diperiksa.
+- Rekonsiliasi buku tabungan dan CBS.
+- Bukti transaksi asli.
+- Kertas kerja audit.
+- Metode penentuan nilai kerugian.
+- Bukti pemulihan.
+- Pengujian kemungkinan penghitungan ganda.
+Hal penting lainnya adalah memastikan apakah angka Rp1.033.074.146,55 merupakan nilai transaksi bermasalah, kerugian aktual, atau nilai kerugian yang telah dikurangi pemulihan.
+
+Ketiga istilah itu tidak boleh dipertukarkan.
+Berita Acara Pemeriksaan Ahli(1).pdf
+
+IX. MATRIKS INVESTIGASI PEMBELAAN YANG AKAN SAYA BANGUN
+Saya akan membuat satu matriks induk untuk mengendalikan seluruh investigasi. Ini menjadi dokumen kerja utama tim kuasa hukum.
+Objek investigasi	Fakta yang harus ditemukan	Target pembuktian
+Transaksi 14 nasabah	Slip asli, CBS, buku tabungan, aliran uang	Pelaku dan penerima manfaat
+Ketekoran kas	Laporan AA/ZZ, opname, kunci brankas	Penguasaan fisik dan tanggung jawab
+Perubahan limit	Log CBS, user ID, perintah IT	Pihak yang mengubah dan mengetahui
+Fiat Direksi	Slip asli, waktu tanda tangan, saksi	Pengetahuan dan kesengajaan
+Penggunaan kas	Voucher, SPJ, nota, rekening	Penggunaan dinas atau pribadi
+Pengawasan	SOP, Job Description, laporan SPI	Batas kewajiban individual
+Kerugian negara	Kertas kerja, audit, pemulihan	Nilai kerugian yang dapat dipertanggungjawabkan
+
+Saya akan membagi pekerjaan menjadi empat jalur investigasi.
+Empat jalur investigasi pembelaan
+1. Jalur 1 — Forensik keuangan
+   
+   Menelusuri setiap rupiah, transaksi, rekening, voucher, jurnal, dan pihak penerima manfaat.
+2. Jalur 2 — Forensik digital
+   
+   Mengidentifikasi siapa yang mengubah limit, menggunakan akun administrator, menghapus transaksi, dan mengakses CBS.
+3. Jalur 3 — Investigasi personal dan struktural
+   
+   Memeriksa peran Evi, Rubingatin, Hendy, SPI, Direksi, bagian akuntansi, dan pihak lainnya berdasarkan kewenangan masing-masing.
+4. Jalur 4 — Audit hukum dan pembuktian
+   
+   Menguji unsur pidana, pertanggungjawaban individual, hubungan kausalitas, metode audit kerugian, dan keabsahan alat bukti.
+
+X. RANCANGAN CROSS-EXAMINATION YANG AKAN SAYA PERSIAPKAN
+Saya tidak akan membuat pertanyaan yang sekadar meminta saksi mengulangi keterangannya. Saya akan menyusun pertanyaan berantai, sehingga setiap jawaban mengunci fakta tertentu dan dapat dipertemukan dengan dokumen.
+A. Pemeriksaan silang terhadap Evi Sulistia Watiningsih
+Prioritas utama
+Mengenai keterlibatan Elya
+1. Saudari menyatakan Elya mengetahui perubahan limit otorisasi CBS. Apakah Saudari melihat sendiri Elya memberikan perintah perubahan tersebut?
+2. Kapan, di mana, dan dalam keadaan bagaimana Elya menyampaikan persetujuan tersebut?
+3. Apakah Saudari memiliki dokumen, rekaman percakapan, atau saksi lain yang membuktikan pengetahuan Elya?
+4. Apakah Saudari pernah menyerahkan uang hasil transaksi yang Saudari lakukan kepada Elya?
+5. Jika pernah, sebutkan tanggal, jumlah, tempat, dan bukti penyerahannya.
+Mengenai slip dan fiat
+6. Apakah seluruh slip yang Saudari gunakan untuk melakukan penarikan fiktif dibuat oleh Saudari sendiri?
+7. Apakah Saudari memberitahukan kepada Elya bahwa transaksi tersebut merupakan transaksi fiktif?
+8. Ketika Saudari meminta fiat, apakah Saudari menyerahkan informasi yang sebenarnya mengenai identitas dan kehadiran nasabah?
+9. Apakah Saudari dapat membedakan slip yang benar-benar merupakan transaksi nasabah dengan slip yang Saudari buat untuk kepentingan Saudari sendiri?
+10. Apakah terdapat bukti bahwa Elya mengetahui adanya pemalsuan tersebut ketika memberikan paraf?
+Mengenai penguasaan kas
+11. Siapa yang menghitung uang kas harian bersama Saudari?
+12. Siapa yang menyimpan kunci brankas?
+13. Siapa yang mengetahui kode kombinasi?
+14. Apakah Saudari dapat membuka brankas tanpa kehadiran Direksi?
+15. Apakah Saudari pernah melaporkan langsung kepada Elya mengenai ketidaksesuaian saldo kas?
+Mengenai konsistensi keterangan
+16. Apakah Saudari pernah memberikan keterangan berbeda dalam perkara yang telah diputus terhadap Saudari?
+17. Apakah seluruh keterangan mengenai Elya yang Saudari berikan sekarang berdasarkan pengalaman dan pengamatan sendiri?
+18. Mana yang Saudari ketahui langsung dan mana yang Saudari ketahui dari penjelasan orang lain?
+Penting: pertanyaan mengenai perkara terdahulu harus didasarkan pada salinan putusan dan BAP terdahulu yang sudah diperoleh. Jangan mengasumsikan adanya kontradiksi sebelum dokumennya dibandingkan.
+B. Pemeriksaan silang terhadap ahli Inspektorat
+Prioritas utama
+1. Apakah Saudara merupakan bagian dari tim yang melakukan audit dan sekaligus memberikan keterangan ahli dalam perkara ini?
+2. Apakah Saudara memeriksa seluruh transaksi atau menggunakan metode sampling?
+3. Apakah Saudara melakukan pemeriksaan forensik terhadap seluruh log CBS?
+4. Apakah Saudara dapat menunjukkan bukti bahwa Elya secara pribadi menerima uang dari transaksi fiktif?
+5. Apakah Saudara melakukan pemeriksaan menyeluruh terhadap penguasaan brankas?
+6. Apakah Saudara memeriksa buku serah terima kunci dan akses ruang khasanah?
+7. Apakah Saudara memperoleh seluruh dokumen SPI tahun 2016, 2017, dan 2018?
+8. Apakah Saudara meminta bukti pendukung secara tertulis kepada Rubingatin dan Hendy atas keterangan mereka?
+9. Bagaimana Saudara membedakan kelalaian pengawasan dengan kesengajaan melakukan tindak pidana?
+10. Apakah Saudara mempunyai kewenangan untuk menyimpulkan seseorang memenuhi unsur turut serta dalam tindak pidana korupsi?
+11. Mengapa terdapat perbedaan angka ketekoran kas Rp245.002.333 dan Rp245.001.333 dalam BAP?
+12. Apakah angka pemulihan Rp937.635.195,78 sudah diperhitungkan dalam penentuan kerugian?
+13. Apakah Saudara dapat memastikan bahwa setiap komponen kerugian tidak dihitung dua kali?
+14. Apakah Saudara melakukan penelusuran sampai kepada penerima akhir uang dari masing-masing transaksi?
+Tujuan saya adalah membatasi pendapat ahli pada apa yang benar-benar diperiksa dan menjadi kompetensinya.
+C. Pemeriksaan terhadap Rubingatin dan Hendy Purnomo
+Ini dua saksi yang tidak boleh dilewatkan.
+
+Kepada Rubingatin:
+- Siapa yang memegang kunci brankas setiap hari?
+- Siapa yang menghitung kas awal dan akhir hari?
+- Siapa yang memeriksa kesesuaian saldo dengan uang fisik?
+- Siapa yang meminta perubahan limit kepada Hendy?
+- Mengapa terdapat transaksi di atas Rp25 juta yang diotorisasi Kabag Ops?
+- Apakah seluruh pengeluaran kas Elya mempunyai voucher dan pertanggungjawaban?
+- Apakah Rubingatin menerima bukti pertanggungjawaban Elya?
+Kepada Hendy Purnomo:
+- Siapa yang meminta perubahan limit teller dari Rp5 juta menjadi Rp500 juta?
+- Siapa yang meminta perubahan limit Kabag Ops menjadi unlimited?
+- Apakah perintah itu tertulis atau lisan?
+- Apakah ada tiket perubahan sistem?
+- Apakah ada persetujuan Direksi?
+- Apakah perubahan dicatat dalam log administrator?
+- Apakah Elya mengetahui perubahan tersebut?
+- Apakah Hendy pernah mengonfirmasi perubahan tersebut kepada Direksi?
+Di sini kita harus menemukan siapa yang menjadi pengambil keputusan sebenarnya.
+
+XI. STRATEGI HUKUM: MEMISAHKAN KESALAHAN TATA KELOLA DENGAN TINDAK PIDANA KORUPSI
+Ini merupakan jantung pembelaan.
+
+Saya akan membuat dua konstruksi yang berbeda.
+Konstruksi pertama: tanggung jawab pengelolaan perusahaan
+- Kelemahan pengendalian internal.
+- Ketidaksesuaian SOP.
+- Pengawasan yang tidak optimal.
+- Kesalahan administrasi.
+- Ketidakpatuhan terhadap kebijakan otorisasi.
+
+Konstruksi kedua: pertanggungjawaban pidana individual
+- Perbuatan konkret terdakwa.
+- Bentuk kesengajaan atau kesalahan yang dipersyaratkan.
+- Penyalahgunaan kewenangan apabila menjadi unsur dakwaan.
+- Keuntungan yang dituju atau diperoleh sesuai rumusan pasal.
+- Hubungan kausalitas dengan kerugian.
+- Bentuk penyertaan atau pembantuan apabila didakwakan.
+
+Kedua konstruksi tersebut mungkin berkaitan, tetapi tidak identik.
+
+Seorang Direktur dapat memiliki tanggung jawab pengawasan perusahaan. Namun, untuk menjatuhkan pertanggungjawaban pidana, harus dibuktikan unsur tindak pidana yang didakwakan kepada dirinya.
+
+Sebaliknya, seorang Direktur juga tidak otomatis bebas dari pertanggungjawaban pidana hanya karena tidak menerima uang secara langsung. Apabila terbukti secara sadar membantu, turut serta, atau melakukan perbuatan yang memenuhi rumusan pidana, ketiadaan penerimaan uang secara pribadi tidak dengan sendirinya menghapus pertanggungjawaban.
+
+Karena itu, saya akan menguji:
+1. Apakah Elya mempunyai kewajiban hukum yang secara konkret dilanggar?
+2. Apakah pelanggaran tersebut dilakukan dengan bentuk kesalahan yang dipersyaratkan?
+3. Apakah terdapat tindakan aktif atau pembiaran yang secara hukum dapat dipertanggungjawabkan?
+4. Apakah Elya mengetahui atau menghendaki terjadinya perbuatan yang menjadi pokok perkara?
+5. Apakah terdapat hubungan kausalitas antara perbuatan Elya dan kerugian yang didakwakan?
+Ada satu persoalan hukum lain yang harus dibuat dalam memorandum tersendiri: peristiwa terjadi pada September 2018–April 2019, sedangkan BAP tahun 2026 mencantumkan Pasal 603 KUHP Nasional atau Pasal 3 UU Tipikor beserta ketentuan penyertaan Pasal 20 KUHP dan UU 1/2026.
+
+Kita harus menguji penerapan hukum menurut waktu terjadinya perbuatan, ketentuan peralihan, asas legalitas, dan ketentuan yang lebih menguntungkan terdakwa apabila relevan. Jangan sampai dasar hukum dakwaan dan penerapan hukum temporal tidak diperiksa.
+XII. APA YANG AKAN SAYA KERJAKAN DALAM 30 HARI PERTAMA?
+Saya akan menjalankan investigasi dengan urutan berikut.
+Tahap	Pekerjaan	Hasil yang harus tersedia
+1	Audit seluruh BAP	Matriks fakta dan kontradiksi
+2	Pemeriksaan dokumen keuangan	Rekonsiliasi transaksi dan kas
+3	Pemeriksaan sistem CBS	Laporan forensik digital
+4	Pemeriksaan saksi kunci	Matriks pengetahuan langsung
+5	Pemeriksaan ahli	Matriks kelemahan metodologi audit
+6	Analisis hukum	Matriks unsur pidana dan pembelaan
+
+Selain itu, saya akan meminta tim segera mengamankan salinan asli atau salinan forensik dari:
+- Database CBS dan backup.
+- Audit trail administrator.
+- Laporan AA dan ZZ.
+- Seluruh slip penarikan dan setoran.
+- Kertas kerja SPI.
+- Laporan OJK.
+- Dokumen pengamanan brankas.
+- Rekening koran BPR.
+- Bukti pengembalian uang nasabah.
+- Dokumen pertanggungjawaban pengeluaran Direksi.
+Pengamanan harus dilakukan melalui prosedur yang sah, dengan menjaga keutuhan dokumen dan tidak mengubah barang bukti.
+
+XIII. KESIMPULAN INVESTIGATIF SEMENTARA SAYA
+Setelah membaca ketiga BAP, saya belum akan menyimpulkan Elya tidak bersalah. Tetapi saya juga belum menemukan dasar yang cukup untuk menerima begitu saja konstruksi bahwa Elya harus bertanggung jawab pidana atas seluruh kerugian Rp1.033.074.146,55.
+
+Ada lima titik yang menurut saya paling potensial untuk menjadi pusat pembelaan:
+1. Atribusi perbuatan
+Prioritas sangat tinggi
+
+Apakah fraud yang dilakukan Evi dapat dibuktikan sebagai perbuatan yang dilakukan, diperintahkan, atau secara sadar dibantu Elya?
+
+2. Perubahan limit CBS
+Prioritas sangat tinggi
+
+Siapa yang mengubah, memerintahkan, mengetahui, dan menyetujui perubahan tersebut?
+
+3. Penguasaan fisik kas
+Prioritas sangat tinggi
+
+Siapa yang sesungguhnya menguasai uang dan melakukan penghitungan serta pengamanan setiap hari?
+
+4. Penggunaan uang kas Direksi
+
+Harus dibuktikan apakah pengeluaran tersebut merupakan biaya dinas, uang muka, atau penggunaan pribadi yang tidak sah.
+
+5. Validitas dan atribusi kerugian
+
+Harus diuji metodologi audit, pemulihan, konsistensi angka, dan hubungan setiap komponen kerugian dengan tindakan individual Elya.
+
+XIV. Satu hal yang ingin saya tekankan sebagai kuasa hukum
+Ada bahaya besar apabila pembelaan hanya berputar pada kalimat:
+
+"Elya tidak menerima uang hasil fraud."
+
+Itu belum cukup.
+
+Pembelaan harus mampu menjawab mengapa transaksi berlangsung, bagaimana sistem bekerja, siapa yang mengendalikan uang, siapa yang mengubah otorisasi, bagaimana Direksi menjalankan tugasnya, dan apakah terdapat bukti kesengajaan Elya.
+
+Saya justru ingin membangun pembelaan berdasarkan rekonstruksi peristiwa, bukan semata-mata menyangkal dakwaan.
+
+Kita harus mengubah pusat pertanyaan dari:
+
+"Karena Elya Direktur, mengapa fraud bisa terjadi?"
+
+Menjadi:
+
+"Perbuatan konkret apa yang dilakukan Elya, kapan dilakukan, dengan kewenangan apa, berdasarkan pengetahuan apa, untuk tujuan apa, dan bagaimana perbuatan itu secara kausal memenuhi seluruh unsur tindak pidana yang didakwakan?"
+
+Itulah investigasi pembelaan yang sesungguhnya.
+
+Langkah berikutnya: saya ingin mengunci satu persoalan terlebih dahulu
+Menurut saya, sebelum menyusun pledoi atau strategi persidangan lebih jauh, kita harus menyelesaikan pertentangan antara keterangan Evi dan Elya mengenai enam transaksi yang berada dalam kewenangan Direksi.
